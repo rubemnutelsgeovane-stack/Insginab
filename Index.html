@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>inglesamericaofc | Curso de Inglês</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: #0f0f0f;
+      color: white;
+      line-height: 1.6;
+    }
+
+    .hero{
+      min-height: 100vh;
+      background: linear-gradient(135deg,#111,#1c1c1c,#222,#0f0f0f);
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    .hero h1{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    .hero span{
+      color:#39ff14;
+    }
+
+    .hero p{
+      max-width:700px;
+      color:#ddd;
+      font-size:1.2rem;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:#39ff14;
+      color:#111;
+      text-decoration:none;
+      padding:18px 45px;
+      border-radius:50px;
+      font-weight:bold;
+      font-size:1.1rem;
+      box-shadow:0 0 20px rgba(57,255,20,0.5);
+      transition:0.3s;
+      display:inline-block;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 30px rgba(57,255,20,0.8);
+    }
+
+    .section{
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    .section h2{
+      font-size:2.4rem;
+      margin-bottom:20px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      max-width:1100px;
+      margin:auto;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#1b1b1b;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.4);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      color:#39ff14;
+      margin-bottom:15px;
+      font-size:1.4rem;
+    }
+
+    .offer{
+      background: linear-gradient(135deg,#ff4747,#ff2d2d);
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    .price-box{
+      max-width:500px;
+      margin:auto;
+      background:white;
+      color:#111;
+      padding:40px;
+      border-radius:25px;
+    }
+
+    .old{
+      text-decoration:line-through;
+      color:#777;
+      font-size:1.2rem;
+    }
+
+    .new{
+      font-size:3rem;
+      font-weight:bold;
+      margin:20px 0;
+    }
+
+    .testimonials{
+      background:#161616;
+      padding:80px 20px;
+    }
+
+    .testimonial-box{
+      max-width:1000px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+
+    .testimonial{
+      background:#222;
+      padding:25px;
+      border-radius:20px;
+    }
+
+    footer{
+      padding:30px;
+      text-align:center;
+      background:#0a0a0a;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Aprenda <span>Inglês</span> de Verdade</h1>
+    <p>
+      Curso completo com aulas ao vivo, conversação,
+      material exclusivo e suporte direto no WhatsApp.
+    </p>
+    <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+      QUERO APRENDER
+    </a>
+  </section>
+
+  <section class="section">
+    <h2>Por que escolher nosso curso?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Aulas ao Vivo</h3>
+        <p>Aprenda com professor em tempo real.</p>
+      </div>
+
+      <div class="card">
+        <h3>Conversação</h3>
+        <p>Treine fala e pronúncia como um nativo.</p>
+      </div>
+
+      <div class="card">
+        <h3>Certificado</h3>
+        <p>Receba certificado ao concluir.</p>
+      </div>
+
+      <div class="card">
+        <h3>Suporte VIP</h3>
+        <p>Atendimento rápido no WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="section">
+      <h2>O que nossos alunos dizem</h2>
+    </div>
+
+    <div class="testimonial-box">
+      <div class="testimonial">
+        “Curso incrível, consegui aprender muito rápido!”
+      </div>
+
+      <div class="testimonial">
+        “As aulas ao vivo são perfeitas e fáceis de entender.”
+      </div>
+
+      <div class="testimonial">
+        “Melhor investimento que fiz para meu futuro.”
+      </div>
+    </div>
+  </section>
+
+  <section class="offer">
+    <div class="price-box">
+      <h2>Oferta Especial</h2>
+      <p class="old">De R$ 997,00</p>
+      <p class="new">12x de R$ 49,90</p>
+      <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+        ENTRAR AGORA
+      </a>
+    </div>
+  </section>
+
+  <section class="hero" style="min-height:60vh;">
+    <h1>Seu futuro começa <span>agora</span></h1>
+    <p>
+      Não perca a chance de falar inglês e transformar sua vida.
+    </p>
+    <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+      QUERO APRENDER
+    </a>
+  </section>
+
+  <footer>
+    © 2026 inglesamericaofc | Todos os direitos reservados
+  </footer>
+
+</body>
+  </html>
